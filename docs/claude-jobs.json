@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-25T03:15:11.421834+00:00",
-  "totalJobs": 932,
+  "lastUpdated": "2026-12-26T03:14:45.713669+00:00",
+  "totalJobs": 930,
   "sources": [
     "Anthropic",
     "Ashby",
@@ -10,6 +10,28 @@
     "RemoteOK"
   ],
   "jobs": [
+    {
+      "id": "rok-remote-senior-revenue-analytics-analyst-gitlab-1139522",
+      "company": "GitLab",
+      "position": "Senior Revenue Analytics Analyst",
+      "location": "Remote (US Only)",
+      "locations": [
+        "US Only"
+      ],
+      "remote": true,
+      "salary": "",
+      "description": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the...",
+      "applyUrl": "https://remoteOK.com/remote-jobs/remote-senior-revenue-analytics-analyst-gitlab-1139522",
+      "source": "RemoteOK",
+      "sourceUrl": "https://remoteok.com/remote-jobs/remote-senior-revenue-analytics-analyst-gitlab-1139522",
+      "postedAt": "2026-12-25T01:00:21+00:00",
+      "tags": [
+        "Claude Code",
+        "Python",
+        "MCP"
+      ],
+      "companyIcon": ""
+    },
     {
       "id": "gr-coast-6212510004",
       "company": "Coast",
@@ -220,28 +242,6 @@
         "Cursor"
       ],
       "companyIcon": "https://intercom.com/favicon.ico"
-    },
-    {
-      "id": "gr-gitlab-8999384002",
-      "company": "GitLab",
-      "position": "Senior Revenue Analytics Analyst ",
-      "location": "Remote, United States",
-      "locations": [
-        "Remote, United States"
-      ],
-      "remote": true,
-      "salary": "",
-      "description": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the...",
-      "applyUrl": "https://job-boards.greenhouse.io/gitlab/jobs/8999384002",
-      "source": "Greenhouse",
-      "sourceUrl": "https://job-boards.greenhouse.io/gitlab/jobs/8999384002",
-      "postedAt": "2026-12-24T09:48:59-05:00",
-      "tags": [
-        "Claude Code",
-        "Python",
-        "MCP"
-      ],
-      "companyIcon": "https://gitlab.com/favicon.ico"
     },
     {
       "id": "as-hud-ed3cca5d-1662-4312-9756-8cb61d63d4cf",
@@ -652,19 +652,19 @@
       "companyIcon": "https://fivetran.com/favicon.ico"
     },
     {
-      "id": "gr-fivetran-7980977003",
+      "id": "gr-fivetran-8017186003",
       "company": "Fivetran",
       "position": "Senior Software Engineer, Orchestration",
-      "location": "Ontario, Canada",
+      "location": "Austin, Texas, United States, AMER",
       "locations": [
-        "Ontario, Canada"
+        "Austin, Texas, United States, AMER"
       ],
       "remote": false,
       "salary": "",
       "description": "From Fivetran’s founding until now, our mission has remained the same: to make access to data as simple and reliable as electricity. With Fivetran, customer data arrives in their warehouses, canonical and ready to query, with no engineering or maintenance required. We’re proud that more...",
-      "applyUrl": "https://www.fivetran.com/careers/job?gh_jid=7980977003",
+      "applyUrl": "https://www.fivetran.com/careers/job?gh_jid=8017186003",
       "source": "Greenhouse",
-      "sourceUrl": "https://www.fivetran.com/careers/job?gh_jid=7980977003",
+      "sourceUrl": "https://www.fivetran.com/careers/job?gh_jid=8017186003",
       "postedAt": "2026-12-23T17:54:05-05:00",
       "tags": [
         "Claude Code",
@@ -681,19 +681,19 @@
       "companyIcon": "https://fivetran.com/favicon.ico"
     },
     {
-      "id": "gr-fivetran-8224089003",
+      "id": "gr-fivetran-8211530003",
       "company": "Fivetran",
       "position": "Staff Product Operations Manager",
-      "location": "Denver, Colorado, United States, AMER",
+      "location": "Oakland, California, United States, AMER",
       "locations": [
-        "Denver, Colorado, United States, AMER"
+        "Oakland, California, United States, AMER"
       ],
       "remote": false,
       "salary": "",
       "description": "From Fivetran’s founding until now, our mission has remained the same: to make access to data as simple and reliable as electricity. With Fivetran, customer data arrives in their warehouses, canonical and ready to query, with no engineering or maintenance required. We’re proud that more...",
-      "applyUrl": "https://www.fivetran.com/careers/job?gh_jid=8224089003",
+      "applyUrl": "https://www.fivetran.com/careers/job?gh_jid=8211530003",
       "source": "Greenhouse",
-      "sourceUrl": "https://www.fivetran.com/careers/job?gh_jid=8224089003",
+      "sourceUrl": "https://www.fivetran.com/careers/job?gh_jid=8211530003",
       "postedAt": "2026-12-23T17:54:05-05:00",
       "tags": [
         "Claude Code",
@@ -2115,28 +2115,26 @@
       "companyIcon": ""
     },
     {
-      "id": "gr-mongodb-8404811",
+      "id": "gr-mongodb-8401912",
       "company": "MongoDB",
       "position": "Senior Solutions Architect - Application Modernisation",
-      "location": "Brazil · Mexico · Mexico City",
+      "location": "Cork, Ireland · Dublin · London",
       "locations": [
-        "Brazil",
-        "Mexico",
-        "Mexico City"
+        "Cork, Ireland",
+        "Dublin",
+        "London"
       ],
       "remote": false,
       "salary": "",
-      "description": "AMP Solutions Architect MongoDB’s mission is to empower innovators to create, transform, and disrupt industries by unleashing the power of software and data. We enable organizations of all sizes to easily build, scale, and run modern applications by helping them modernize legacy workloads, embrace...",
-      "applyUrl": "https://www.mongodb.com/careers/job/?gh_jid=8404811",
+      "description": "MongoDB's Application Modernization Platform (AMP) team aims to grow the adoption of MongoDB by accelerating the rate at which legacy applications built on RDBMS can be modernized to MongoDB. The AMP team uses modernization methodologies defined as agentic playbooks and skills for AI Coding...",
+      "applyUrl": "https://www.mongodb.com/careers/job/?gh_jid=8401912",
       "source": "Greenhouse",
-      "sourceUrl": "https://www.mongodb.com/careers/job/?gh_jid=8404811",
+      "sourceUrl": "https://www.mongodb.com/careers/job/?gh_jid=8401912",
       "postedAt": "2026-12-22T09:28:14-05:00",
       "tags": [
         "Claude Code",
         "Python",
         "Node.js",
-        "AWS",
-        "Azure",
         "Docker",
         "Cursor",
         "Copilot",
@@ -2386,19 +2384,19 @@
       "companyIcon": ""
     },
     {
-      "id": "gr-opswat-4751786005",
+      "id": "gr-opswat-4751785005",
       "company": "OPSWAT",
       "position": "Senior AI Engineer, Marketing",
-      "location": "EMEA",
+      "location": "AMER - Remote",
       "locations": [
-        "EMEA"
+        "AMER - Remote"
       ],
-      "remote": false,
+      "remote": true,
       "salary": "",
       "description": "OPSWAT , a global leader in IT, OT , and ICS critical infrastructure cybersecurity, delivers an end-to-end platform that gives public and private sector organizations and enterprises the critical advantage needed to protect their complex networks, secure their devices, and ensure compliance. Over...",
-      "applyUrl": "https://www.opswat.com/jobs/4751786005?gh_jid=4751786005",
+      "applyUrl": "https://www.opswat.com/jobs/4751785005?gh_jid=4751785005",
       "source": "Greenhouse",
-      "sourceUrl": "https://www.opswat.com/jobs/4751786005?gh_jid=4751786005",
+      "sourceUrl": "https://www.opswat.com/jobs/4751785005?gh_jid=4751785005",
       "postedAt": "2026-12-22T08:32:26-05:00",
       "tags": [
         "Claude Code",
@@ -2587,27 +2585,6 @@
         "AWS",
         "Redis",
         "MCP"
-      ],
-      "companyIcon": ""
-    },
-    {
-      "id": "rok-remote-gtm-data-lead-clickhouse-1139375",
-      "company": "ClickHouse",
-      "position": "GTM Data Lead",
-      "location": "Remote (US Only)",
-      "locations": [
-        "US Only"
-      ],
-      "remote": true,
-      "salary": "$150k–$220k",
-      "description": "ClickHouse is hiring a GTM Data Lead to build and lead the team that powers our go-to-market organization with data. In this role, you will set the direction for our GTM data system and the team behind it: the models, metrics, and tools that Sales and Revenue Operations run on every day. In this...",
-      "applyUrl": "https://remoteOK.com/remote-jobs/remote-gtm-data-lead-clickhouse-1139375",
-      "source": "RemoteOK",
-      "sourceUrl": "https://remoteok.com/remote-jobs/remote-gtm-data-lead-clickhouse-1139375",
-      "postedAt": "2026-12-21T20:20:07+00:00",
-      "tags": [
-        "Claude Code",
-        "Python"
       ],
       "companyIcon": ""
     },
@@ -4570,19 +4547,19 @@
       "companyIcon": ""
     },
     {
-      "id": "gr-axon-7902820003",
+      "id": "gr-axon-7981676003",
       "company": "Axon",
       "position": "Senior FPGA & Firmware Engineer - SDR",
-      "location": "Boston, Massachusetts, United States",
+      "location": "Scottsdale, Arizona, United States",
       "locations": [
-        "Boston, Massachusetts, United States"
+        "Scottsdale, Arizona, United States"
       ],
       "remote": false,
       "salary": "",
       "description": "Join Axon and be a Force for Good. At Axon, we’re on a mission to Protect Life. We’re explorers, pursuing society’s most critical safety and justice issues with our ecosystem of devices and cloud software. Like our products, we work better together. We connect with candor and care, seeking out...",
-      "applyUrl": "https://job-boards.greenhouse.io/axon/jobs/7902820003",
+      "applyUrl": "https://job-boards.greenhouse.io/axon/jobs/7981676003",
       "source": "Greenhouse",
-      "sourceUrl": "https://job-boards.greenhouse.io/axon/jobs/7902820003",
+      "sourceUrl": "https://job-boards.greenhouse.io/axon/jobs/7981676003",
       "postedAt": "2026-12-17T10:42:43-05:00",
       "tags": [
         "Claude Code",
@@ -4712,19 +4689,19 @@
       "companyIcon": ""
     },
     {
-      "id": "gr-axon-8009627003",
+      "id": "gr-axon-8222715003",
       "company": "Axon",
       "position": "Staff Site Reliability Engineer",
-      "location": "Seattle, Washington, United States",
+      "location": "Atlanta, Georgia, United States",
       "locations": [
-        "Seattle, Washington, United States"
+        "Atlanta, Georgia, United States"
       ],
       "remote": false,
       "salary": "",
       "description": "Join Axon and be a Force for Good. At Axon, we’re on a mission to Protect Life. We’re explorers, pursuing society’s most critical safety and justice issues with our ecosystem of devices and cloud software. Like our products, we work better together. We connect with candor and care, seeking out...",
-      "applyUrl": "https://job-boards.greenhouse.io/axon/jobs/8009627003",
+      "applyUrl": "https://job-boards.greenhouse.io/axon/jobs/8222715003",
       "source": "Greenhouse",
-      "sourceUrl": "https://job-boards.greenhouse.io/axon/jobs/8009627003",
+      "sourceUrl": "https://job-boards.greenhouse.io/axon/jobs/8222715003",
       "postedAt": "2026-12-17T10:42:43-05:00",
       "tags": [
         "Claude Code",
@@ -6124,7 +6101,7 @@
       "companyIcon": ""
     },
     {
-      "id": "gr-toast-8333416",
+      "id": "gr-toast-8038744",
       "company": "Toast",
       "position": "Android Software Engineer",
       "location": "Dublin, Ireland",
@@ -6134,9 +6111,9 @@
       "remote": false,
       "salary": "",
       "description": "Toast creates technology to help restaurants and local businesses succeed in a digital world, helping business owners operate, increase sales, engage customers, and keep employees happy. Are you interested in using the latest technology to help our customers build amazing relationships with their...",
-      "applyUrl": "https://careers.toasttab.com/jobs?gh_jid=8333416",
+      "applyUrl": "https://careers.toasttab.com/jobs?gh_jid=8038744",
       "source": "Greenhouse",
-      "sourceUrl": "https://careers.toasttab.com/jobs?gh_jid=8333416",
+      "sourceUrl": "https://careers.toasttab.com/jobs?gh_jid=8038744",
       "postedAt": "2026-12-15T16:03:41-05:00",
       "tags": [
         "Claude Code",
@@ -6635,7 +6612,7 @@
       ],
       "remote": false,
       "salary": "",
-      "description": "About Plaud Inc.\n\nPlaud is building the real-world AI interface for professionals to amplify intelligence, elevate productivity and performance, loved by over 3,000,000 users worldwide since 2023. With a mission to amplify human intelligence, Plaud captures, structures, and compounds the...",
+      "description": "About Plaud Inc.\n\nPlaud is the wearable AI companion that turns your conversations into your best work, so you are free to focus on what matters. Plaud devices, from Plaud Note Pro and Plaud NotePin S to Plaud One earbuds, capture every conversation and the intent behind each decision. Plaud...",
       "applyUrl": "https://jobs.ashbyhq.com/Plaud/005b098a-b3e1-42c3-9f4a-87c8833d563c",
       "source": "Ashby",
       "sourceUrl": "https://jobs.ashbyhq.com/Plaud/005b098a-b3e1-42c3-9f4a-87c8833d563c",
@@ -6708,7 +6685,7 @@
       ],
       "remote": false,
       "salary": "",
-      "description": "About Plaud Inc.\n\nPlaud is building the real-world AI interface for professionals to amplify intelligence, elevate productivity and performance, loved by over 3,000,000 users worldwide since 2023. With a mission to amplify human intelligence, Plaud captures, structures, and compounds the...",
+      "description": "About Plaud Inc.\n\nPlaud is the wearable AI companion that turns your conversations into your best work, so you are free to focus on what matters. Plaud devices, from Plaud Note Pro and Plaud NotePin S to Plaud One earbuds, capture every conversation and the intent behind each decision. Plaud...",
       "applyUrl": "https://jobs.ashbyhq.com/Plaud/5731b0e8-885d-4841-a77b-1087e4ca36ee",
       "source": "Ashby",
       "sourceUrl": "https://jobs.ashbyhq.com/Plaud/5731b0e8-885d-4841-a77b-1087e4ca36ee",
@@ -6728,7 +6705,7 @@
       ],
       "remote": false,
       "salary": "",
-      "description": "About Plaud Inc.\n\nPlaud is building the real-world AI interface for professionals to amplify intelligence, elevate productivity and performance, loved by over 3,000,000 users worldwide since 2023. With a mission to amplify human intelligence, Plaud captures, structures, and compounds the...",
+      "description": "About Plaud Inc.\n\nPlaud is the wearable AI companion that turns your conversations into your best work, so you are free to focus on what matters. Plaud devices, from Plaud Note Pro and Plaud NotePin S to Plaud One earbuds, capture every conversation and the intent behind each decision. Plaud...",
       "applyUrl": "https://jobs.ashbyhq.com/Plaud/e0b05384-2fad-4948-95b7-2b312afe9b38",
       "source": "Ashby",
       "sourceUrl": "https://jobs.ashbyhq.com/Plaud/e0b05384-2fad-4948-95b7-2b312afe9b38",
@@ -6748,7 +6725,7 @@
       ],
       "remote": false,
       "salary": "",
-      "description": "About Plaud Inc.\n\nPlaud is building the real-world AI interface for professionals to amplify intelligence, elevate productivity and performance, loved by over 3,000,000 users worldwide since 2023. With a mission to amplify human intelligence, Plaud captures, structures, and compounds the...",
+      "description": "About Plaud Inc.\n\nPlaud is the wearable AI companion that turns your conversations into your best work, so you are free to focus on what matters. Plaud devices, from Plaud Note Pro and Plaud NotePin S to Plaud One earbuds, capture every conversation and the intent behind each decision. Plaud...",
       "applyUrl": "https://jobs.ashbyhq.com/Plaud/64bb3fed-e6d3-4095-8226-c7c086da8435",
       "source": "Ashby",
       "sourceUrl": "https://jobs.ashbyhq.com/Plaud/64bb3fed-e6d3-4095-8226-c7c086da8435",
@@ -6894,7 +6871,7 @@
       ],
       "remote": false,
       "salary": "$147K-$219K",
-      "description": "About Plaud Inc.\n\nPlaud is building the real-world AI interface for professionals to amplify intelligence, elevate productivity and performance, loved by over 3,000,000 users worldwide since 2023. With a mission to amplify human intelligence, Plaud captures, structures, and compounds the...",
+      "description": "About Plaud Inc.\n\nPlaud is the wearable AI companion that turns your conversations into your best work, so you are free to focus on what matters. Plaud devices, from Plaud Note Pro and Plaud NotePin S to Plaud One earbuds, capture every conversation and the intent behind each decision. Plaud...",
       "applyUrl": "https://jobs.ashbyhq.com/Plaud/36b5d86d-6a3b-46a3-a67e-247a62db7569",
       "source": "Ashby",
       "sourceUrl": "https://jobs.ashbyhq.com/Plaud/36b5d86d-6a3b-46a3-a67e-247a62db7569",
@@ -6916,7 +6893,7 @@
       ],
       "remote": false,
       "salary": "$147K-$219K",
-      "description": "About Plaud Inc.\n\nPlaud is building the real-world AI interface for professionals to amplify intelligence, elevate productivity and performance, loved by over 3,000,000 users worldwide since 2023. With a mission to amplify human intelligence, Plaud captures, structures, and compounds the...",
+      "description": "About Plaud Inc.\n\nPlaud is the wearable AI companion that turns your conversations into your best work, so you are free to focus on what matters. Plaud devices, from Plaud Note Pro and Plaud NotePin S to Plaud One earbuds, capture every conversation and the intent behind each decision. Plaud...",
       "applyUrl": "https://jobs.ashbyhq.com/Plaud/e571b286-49df-4ad6-a3a5-29a4dd026a09",
       "source": "Ashby",
       "sourceUrl": "https://jobs.ashbyhq.com/Plaud/e571b286-49df-4ad6-a3a5-29a4dd026a09",
@@ -7605,7 +7582,7 @@
       ],
       "remote": false,
       "salary": "",
-      "description": "About Plaud Inc.\n\nPlaud is building the real-world AI interface for professionals to amplify intelligence, elevate productivity and performance, loved by over 3,000,000 users worldwide since 2023. With a mission to amplify human intelligence, Plaud captures, structures, and compounds the...",
+      "description": "About Plaud Inc.\n\nPlaud is the wearable AI companion that turns your conversations into your best work, so you are free to focus on what matters. Plaud devices, from Plaud Note Pro and Plaud NotePin S to Plaud One earbuds, capture every conversation and the intent behind each decision. Plaud...",
       "applyUrl": "https://jobs.ashbyhq.com/Plaud/a6177def-caa7-4c8e-88d3-3d937a3d2969",
       "source": "Ashby",
       "sourceUrl": "https://jobs.ashbyhq.com/Plaud/a6177def-caa7-4c8e-88d3-3d937a3d2969",
@@ -8551,27 +8528,6 @@
       "companyIcon": "https://www.anthropic.com/favicon.ico"
     },
     {
-      "id": "anth-5486780008",
-      "company": "Anthropic",
-      "position": "Applied AI Architect, Beneficial Deployment",
-      "location": "Sydney, Australia",
-      "locations": [
-        "Sydney, Australia"
-      ],
-      "remote": false,
-      "salary": "",
-      "description": "We're looking for an Applied AI Architect to join Beneficial Deployments, focused on helping nonprofits and research institutes in APAC get real value from Claude. You'll be the technical lead for a portfolio of partners, working alongside our Account Executives from first conversation through...",
-      "applyUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5486780008",
-      "source": "Anthropic",
-      "sourceUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5486780008",
-      "postedAt": "2026-12-10T15:06:58-05:00",
-      "tags": [
-        "Claude Code",
-        "Anthropic"
-      ],
-      "companyIcon": "https://www.anthropic.com/favicon.ico"
-    },
-    {
       "id": "anth-5486776008",
       "company": "Anthropic",
       "position": "Applied AI Architect, Beneficial Deployment",
@@ -8585,6 +8541,27 @@
       "applyUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5486776008",
       "source": "Anthropic",
       "sourceUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5486776008",
+      "postedAt": "2026-12-10T15:06:58-05:00",
+      "tags": [
+        "Claude Code",
+        "Anthropic"
+      ],
+      "companyIcon": "https://www.anthropic.com/favicon.ico"
+    },
+    {
+      "id": "anth-5486780008",
+      "company": "Anthropic",
+      "position": "Applied AI Architect, Beneficial Deployment",
+      "location": "Sydney, Australia",
+      "locations": [
+        "Sydney, Australia"
+      ],
+      "remote": false,
+      "salary": "",
+      "description": "We're looking for an Applied AI Architect to join Beneficial Deployments, focused on helping nonprofits and research institutes in APAC get real value from Claude. You'll be the technical lead for a portfolio of partners, working alongside our Account Executives from first conversation through...",
+      "applyUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5486780008",
+      "source": "Anthropic",
+      "sourceUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5486780008",
       "postedAt": "2026-12-10T15:06:58-05:00",
       "tags": [
         "Claude Code",
@@ -10403,7 +10380,7 @@
       ],
       "remote": false,
       "salary": "",
-      "description": "About Plaud Inc.\n\nPlaud is building the real-world AI interface for professionals to amplify intelligence, elevate productivity and performance, loved by over 3,000,000 users worldwide since 2023. With a mission to amplify human intelligence, Plaud captures, structures, and compounds the...",
+      "description": "About Plaud Inc.\n\nPlaud is the wearable AI companion that turns your conversations into your best work, so you are free to focus on what matters. Plaud devices, from Plaud Note Pro and Plaud NotePin S to Plaud One earbuds, capture every conversation and the intent behind each decision. Plaud...",
       "applyUrl": "https://jobs.ashbyhq.com/Plaud/1db1a6c8-f711-46db-9a56-d52c9cb2833e",
       "source": "Ashby",
       "sourceUrl": "https://jobs.ashbyhq.com/Plaud/1db1a6c8-f711-46db-9a56-d52c9cb2833e",
@@ -11904,19 +11881,19 @@
       "companyIcon": ""
     },
     {
-      "id": "gr-samsara-8359994",
+      "id": "gr-samsara-8359997",
       "company": "Samsara",
       "position": "Lead Design Engineer",
-      "location": "Remote - US",
+      "location": "Remote - Canada",
       "locations": [
-        "Remote - US"
+        "Remote - Canada"
       ],
       "remote": true,
       "salary": "",
       "description": "Who we are Samsara (NYSE: IOT) is the pioneer of the Connected Operations™ Cloud, which is a platform that enables organizations that depend on physical operations to harness Internet of Things (IoT) data to develop actionable insights and improve their operations. At Samsara, we are helping...",
-      "applyUrl": "https://www.samsara.com/company/careers/roles/8359994?gh_jid=8359994",
+      "applyUrl": "https://www.samsara.com/company/careers/roles/8359997?gh_jid=8359997",
       "source": "Greenhouse",
-      "sourceUrl": "https://www.samsara.com/company/careers/roles/8359994?gh_jid=8359994",
+      "sourceUrl": "https://www.samsara.com/company/careers/roles/8359997?gh_jid=8359997",
       "postedAt": "2026-12-02T10:47:46-05:00",
       "tags": [
         "Claude Code",
@@ -12033,7 +12010,7 @@
       ],
       "remote": false,
       "salary": "",
-      "description": "About Plaud Inc.\n\nPlaud is building the real-world AI interface for professionals to amplify intelligence, elevate productivity and performance, loved by over 3,000,000 users worldwide since 2023. With a mission to amplify human intelligence, Plaud captures, structures, and compounds the...",
+      "description": "About Plaud Inc.\n\nPlaud is the wearable AI companion that turns your conversations into your best work, so you are free to focus on what matters. Plaud devices, from Plaud Note Pro and Plaud NotePin S to Plaud One earbuds, capture every conversation and the intent behind each decision. Plaud...",
       "applyUrl": "https://jobs.ashbyhq.com/Plaud/f8aaeb21-6813-4776-8bb8-14b6f188359e",
       "source": "Ashby",
       "sourceUrl": "https://jobs.ashbyhq.com/Plaud/f8aaeb21-6813-4776-8bb8-14b6f188359e",
@@ -12054,7 +12031,7 @@
       ],
       "remote": false,
       "salary": "",
-      "description": "About Plaud Inc.\n\nPlaud is building the real-world AI interface for professionals to amplify intelligence, elevate productivity and performance, loved by over 3,000,000 users worldwide since 2023. With a mission to amplify human intelligence, Plaud captures, structures, and compounds the...",
+      "description": "About Plaud Inc.\n\nPlaud is the wearable AI companion that turns your conversations into your best work, so you are free to focus on what matters. Plaud devices, from Plaud Note Pro and Plaud NotePin S to Plaud One earbuds, capture every conversation and the intent behind each decision. Plaud...",
       "applyUrl": "https://jobs.ashbyhq.com/Plaud/1349593f-77f7-4b11-a892-ee71fa1befa5",
       "source": "Ashby",
       "sourceUrl": "https://jobs.ashbyhq.com/Plaud/1349593f-77f7-4b11-a892-ee71fa1befa5",
@@ -12258,19 +12235,19 @@
       "companyIcon": ""
     },
     {
-      "id": "gr-affirm-7829427003",
+      "id": "gr-affirm-7829429003",
       "company": "Affirm",
       "position": "Staff Software Engineer, Mobile (App Infrastructure)",
-      "location": "Remote US",
+      "location": "Remote Canada",
       "locations": [
-        "Remote US"
+        "Remote Canada"
       ],
       "remote": true,
-      "salary": "$230,000 - $290,000",
+      "salary": "$181,000 - $241,000",
       "description": "At Affirm, we exist for the moments that matter—giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most. App Infrastructure is the team behind Affirm's shared mobile app infrastructure — the platform every other mobile...",
-      "applyUrl": "https://job-boards.greenhouse.io/affirm/jobs/7829427003",
+      "applyUrl": "https://job-boards.greenhouse.io/affirm/jobs/7829429003",
       "source": "Greenhouse",
-      "sourceUrl": "https://job-boards.greenhouse.io/affirm/jobs/7829427003",
+      "sourceUrl": "https://job-boards.greenhouse.io/affirm/jobs/7829429003",
       "postedAt": "2026-12-01T14:26:48-05:00",
       "tags": [
         "Claude Code",
@@ -14909,27 +14886,6 @@
         "Azure",
         "Docker",
         "Kubernetes"
-      ],
-      "companyIcon": ""
-    },
-    {
-      "id": "as-kin-c890833a-b6b2-40d2-a028-177efbb46efa",
-      "company": "Kin",
-      "position": "Senior Analyst, Attribute Analytics (Imagery & Property Data)",
-      "location": "Remote (United States)",
-      "locations": [
-        "Remote (United States)"
-      ],
-      "remote": true,
-      "salary": "$119,774 – $131,955 • Offers Equity",
-      "description": "Quick Summary\nTurn listing photos and aerial imagery into property data Kin can trust. Build the models, prove they pay off, and use AI daily. 5+ years analytics required.\n\nWho we are\n\nKin makes life simpler, more affordable, and better for homeowners — especially in the places where climate risks,...",
-      "applyUrl": "https://jobs.ashbyhq.com/kin/c890833a-b6b2-40d2-a028-177efbb46efa",
-      "source": "Ashby",
-      "sourceUrl": "https://jobs.ashbyhq.com/kin/c890833a-b6b2-40d2-a028-177efbb46efa",
-      "postedAt": "2026-11-16T19:17:16.178+00:00",
-      "tags": [
-        "Claude Code",
-        "Python"
       ],
       "companyIcon": ""
     },
@@ -21296,19 +21252,19 @@
       "companyIcon": ""
     },
     {
-      "id": "gr-babylist-6103791004",
+      "id": "gr-babylist-5678188004",
       "company": "Babylist",
       "position": "Staff Software Engineer",
-      "location": "United States",
+      "location": "Canada",
       "locations": [
-        "United States"
+        "Canada"
       ],
       "remote": false,
       "salary": "",
       "description": "What The Role Is As a Staff Engineer at Babylist, you own some of our hardest domains and decide where they go. Millions of families depend on what we build. Agents write most of the code now. So the hard part is yours: what to build, how it should work and whether what shipped was right. You're...",
-      "applyUrl": "https://job-boards.greenhouse.io/babylist/jobs/6103791004",
+      "applyUrl": "https://job-boards.greenhouse.io/babylist/jobs/5678188004",
       "source": "Greenhouse",
-      "sourceUrl": "https://job-boards.greenhouse.io/babylist/jobs/6103791004",
+      "sourceUrl": "https://job-boards.greenhouse.io/babylist/jobs/5678188004",
       "postedAt": "2026-09-03T17:15:06-04:00",
       "tags": [
         "Claude Code",
