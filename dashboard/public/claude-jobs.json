@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-29T03:21:21.319777+00:00",
-  "totalJobs": 927,
+  "lastUpdated": "2026-12-30T03:15:37.078006+00:00",
+  "totalJobs": 929,
   "sources": [
     "Anthropic",
     "Ashby",
@@ -10,6 +10,561 @@
     "RemoteOK"
   ],
   "jobs": [
+    {
+      "id": "as-ruby-labs-6dbf6b18-8fe9-4bc0-a343-1ace1a6d259c",
+      "company": "Ruby Labs",
+      "position": "Head of Product",
+      "location": "European Union · Moldova · Latvia · North Macedonia · Slovakia · Croatia · Czech Republic · Slovenia · Romania · Bulgari",
+      "locations": [
+        "European Union",
+        "Moldova",
+        "Latvia",
+        "North Macedonia",
+        "Slovakia",
+        "Croatia",
+        "Czech Republic",
+        "Slovenia",
+        "Romania",
+        "Bulgaria",
+        "Kazakhstan",
+        "Poland",
+        "Hungary",
+        "Montenegro",
+        "Estonia",
+        "Ukraine",
+        "Lithuania",
+        "Greece",
+        "Serbia",
+        "Bosnia",
+        "Georgia"
+      ],
+      "remote": true,
+      "salary": "",
+      "description": "ABOUT US\n\nRuby Labs is a leading tech company that creates and operates innovative consumer products. We offer a diverse range of opportunities across the health, education, and entertainment industries. Our innovative teams are driving the future of consumer-led products, and we're always looking...",
+      "applyUrl": "https://jobs.ashbyhq.com/ruby-labs/6dbf6b18-8fe9-4bc0-a343-1ace1a6d259c",
+      "source": "Ashby",
+      "sourceUrl": "https://jobs.ashbyhq.com/ruby-labs/6dbf6b18-8fe9-4bc0-a343-1ace1a6d259c",
+      "postedAt": "2026-12-29T21:10:34.858+00:00",
+      "tags": [
+        "Claude Code",
+        "Go",
+        "Ruby"
+      ],
+      "companyIcon": ""
+    },
+    {
+      "id": "gr-andurilindustries-5340398007",
+      "company": "Anduril Industries",
+      "position": "DevOps Engineer",
+      "location": "Fort Collins, Colorado, United States",
+      "locations": [
+        "Fort Collins, Colorado, United States"
+      ],
+      "remote": false,
+      "salary": "$127,000- $170,000",
+      "description": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century’s most innovative companies to the defense industry, Anduril is changing how...",
+      "applyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5340398007?gh_jid=5340398007",
+      "source": "Greenhouse",
+      "sourceUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5340398007?gh_jid=5340398007",
+      "postedAt": "2026-12-29T19:35:28-05:00",
+      "tags": [
+        "Claude Code",
+        "Python",
+        "Docker"
+      ],
+      "companyIcon": ""
+    },
+    {
+      "id": "gr-andurilindustries-5340397007",
+      "company": "Anduril Industries",
+      "position": "DevOps Engineer, Radar",
+      "location": "Fort Collins, Colorado, United States",
+      "locations": [
+        "Fort Collins, Colorado, United States"
+      ],
+      "remote": false,
+      "salary": "$127,000- $170,000",
+      "description": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century’s most innovative companies to the defense industry, Anduril is changing how...",
+      "applyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5340397007?gh_jid=5340397007",
+      "source": "Greenhouse",
+      "sourceUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5340397007?gh_jid=5340397007",
+      "postedAt": "2026-12-29T19:34:50-05:00",
+      "tags": [
+        "Claude Code",
+        "Python",
+        "Docker"
+      ],
+      "companyIcon": ""
+    },
+    {
+      "id": "gr-andurilindustries-5340396007",
+      "company": "Anduril Industries",
+      "position": "Software Quality Engineer, Radar",
+      "location": "Fort Collins, Colorado, United States",
+      "locations": [
+        "Fort Collins, Colorado, United States"
+      ],
+      "remote": false,
+      "salary": "$127,000- $170,000",
+      "description": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century’s most innovative companies to the defense industry, Anduril is changing how...",
+      "applyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5340396007?gh_jid=5340396007",
+      "source": "Greenhouse",
+      "sourceUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5340396007?gh_jid=5340396007",
+      "postedAt": "2026-12-29T19:34:13-05:00",
+      "tags": [
+        "Claude Code",
+        "Python",
+        "Docker"
+      ],
+      "companyIcon": ""
+    },
+    {
+      "id": "as-wealthsimple-8e3b93ba-4e96-47eb-8f88-d53bd1b1b225",
+      "company": "Wealthsimple",
+      "position": "Senior Software Developer, Family Products",
+      "location": "Remote (Canada) · Remote (US)",
+      "locations": [
+        "Remote (Canada)",
+        "Remote (US)"
+      ],
+      "remote": true,
+      "salary": "CA$154.4K – CA$193K • Offers Equity",
+      "description": "BUILD SOMETHING PEOPLE LOVE\n\nWealthsimple is Canada’s leading financial innovator. The company offers a full suite of simple, sophisticated financial products across managed investing, do-it-yourself trading, cryptocurrency, tax filing, spending and saving. Wealthsimple currently serves more than 4...",
+      "applyUrl": "https://jobs.ashbyhq.com/wealthsimple/8e3b93ba-4e96-47eb-8f88-d53bd1b1b225",
+      "source": "Ashby",
+      "sourceUrl": "https://jobs.ashbyhq.com/wealthsimple/8e3b93ba-4e96-47eb-8f88-d53bd1b1b225",
+      "postedAt": "2026-12-29T16:58:13.979+00:00",
+      "tags": [
+        "Claude Code",
+        "TypeScript",
+        "Rust",
+        "Go",
+        "Swift",
+        "Kotlin",
+        "Ruby",
+        "Rails"
+      ],
+      "companyIcon": "https://wealthsimple.com/favicon.ico"
+    },
+    {
+      "id": "gr-natera-6239914004",
+      "company": "Natera",
+      "position": "Software Engineer III, Women's Health",
+      "location": "US Remote",
+      "locations": [
+        "US Remote"
+      ],
+      "remote": true,
+      "salary": "",
+      "description": "Software Engineer III, Women’s Health POSITION SUMMARY Come join our global software engineering team at Natera, a biotech company leading the latest scientific advances of DNA testing for cancer screening, prenatal diagnostics, and transplant care. You will build and maintain the software that...",
+      "applyUrl": "https://job-boards.greenhouse.io/natera/jobs/6239914004",
+      "source": "Greenhouse",
+      "sourceUrl": "https://job-boards.greenhouse.io/natera/jobs/6239914004",
+      "postedAt": "2026-12-29T16:55:11-05:00",
+      "tags": [
+        "Claude Code",
+        "React",
+        "JavaScript",
+        "AWS",
+        "Docker",
+        "Cursor",
+        "Java",
+        "Angular"
+      ],
+      "companyIcon": ""
+    },
+    {
+      "id": "gr-next-internal-7805604003",
+      "company": "ERGO NEXT Group INTERNAL",
+      "position": "Frontend Engineer",
+      "location": "Kfar Saba, IL",
+      "locations": [
+        "Kfar Saba, IL"
+      ],
+      "remote": false,
+      "salary": "",
+      "description": "Location: Kfar Saba, IL (hybrid) ERGO NEXT's mission is to help entrepreneurs thrive. We’re doing that by building the only technology-led, full-stack provider of small business insurance in the industry, taking on the entire value chain and transforming the customer experience. Simply put,...",
+      "applyUrl": "https://job-boards.greenhouse.io/next-internal/jobs/7805604003",
+      "source": "Greenhouse",
+      "sourceUrl": "https://job-boards.greenhouse.io/next-internal/jobs/7805604003",
+      "postedAt": "2026-12-29T14:10:57-05:00",
+      "tags": [
+        "Claude Code",
+        "Node.js",
+        "AWS",
+        "Angular"
+      ],
+      "companyIcon": ""
+    },
+    {
+      "id": "gr-engine-8198911003",
+      "company": "Engine",
+      "position": "Head of Product, Travel",
+      "location": "Remote - US",
+      "locations": [
+        "Remote - US"
+      ],
+      "remote": true,
+      "salary": "",
+      "description": "About Engine Engine is the AI-native platform for intelligent travel. For a decade, Engine has built the proprietary technology and supply behind modern business travel, serving over 40,000 customers and nearly 2 million travelers, along with leading travel and AI companies that build on Engine's...",
+      "applyUrl": "https://job-boards.greenhouse.io/engine/jobs/8198911003",
+      "source": "Greenhouse",
+      "sourceUrl": "https://job-boards.greenhouse.io/engine/jobs/8198911003",
+      "postedAt": "2026-12-29T13:21:10-05:00",
+      "tags": [
+        "Claude Code",
+        "Cursor"
+      ],
+      "companyIcon": ""
+    },
+    {
+      "id": "gr-engine-8222764003",
+      "company": "Engine",
+      "position": "Sr. Product Manager, Travel Programs Data Products",
+      "location": "Remote - US",
+      "locations": [
+        "Remote - US"
+      ],
+      "remote": true,
+      "salary": "",
+      "description": "About Engine Engine is the AI-native platform for intelligent travel. For a decade, Engine has built the proprietary technology and supply behind modern business travel, serving over 40,000 customers and nearly 2 million travelers, along with leading travel and AI companies that build on Engine's...",
+      "applyUrl": "https://job-boards.greenhouse.io/engine/jobs/8222764003",
+      "source": "Greenhouse",
+      "sourceUrl": "https://job-boards.greenhouse.io/engine/jobs/8222764003",
+      "postedAt": "2026-12-29T13:16:28-05:00",
+      "tags": [
+        "Claude Code",
+        "Cursor",
+        "MCP"
+      ],
+      "companyIcon": ""
+    },
+    {
+      "id": "gr-engine-7999646003",
+      "company": "Engine",
+      "position": "Senior Product Manager, Growth",
+      "location": "Remote - US",
+      "locations": [
+        "Remote - US"
+      ],
+      "remote": true,
+      "salary": "",
+      "description": "About Engine Engine is the AI-native platform for intelligent travel. For a decade, Engine has built the proprietary technology and supply behind modern business travel, serving over 40,000 customers and nearly 2 million travelers, along with leading travel and AI companies that build on Engine's...",
+      "applyUrl": "https://job-boards.greenhouse.io/engine/jobs/7999646003",
+      "source": "Greenhouse",
+      "sourceUrl": "https://job-boards.greenhouse.io/engine/jobs/7999646003",
+      "postedAt": "2026-12-29T12:38:47-05:00",
+      "tags": [
+        "Claude Code",
+        "Cursor"
+      ],
+      "companyIcon": ""
+    },
+    {
+      "id": "gr-engine-8017121003",
+      "company": "Engine",
+      "position": "Head of Product, Growth",
+      "location": "Remote - US",
+      "locations": [
+        "Remote - US"
+      ],
+      "remote": true,
+      "salary": "",
+      "description": "About Engine Engine is the AI-native platform for intelligent travel. For a decade, Engine has built the proprietary technology and supply behind modern business travel, serving over 40,000 customers and nearly 2 million travelers, along with leading travel and AI companies that build on Engine's...",
+      "applyUrl": "https://job-boards.greenhouse.io/engine/jobs/8017121003",
+      "source": "Greenhouse",
+      "sourceUrl": "https://job-boards.greenhouse.io/engine/jobs/8017121003",
+      "postedAt": "2026-12-29T12:24:36-05:00",
+      "tags": [
+        "Claude Code",
+        "Cursor"
+      ],
+      "companyIcon": ""
+    },
+    {
+      "id": "le-ciandt-5e5a57c8-133f-4c32-afa6-5ea8cbf43325",
+      "company": "Ciandt",
+      "position": "[Job - 33039] Developer .NET Master, Brazil",
+      "location": "Brazil",
+      "locations": [
+        "Brazil"
+      ],
+      "remote": true,
+      "salary": "",
+      "description": "At CI&T, we help large enterprises transform the potential of AI into real business impact with AI Deployment, AI-native execution, and tech-integrated business solutions.\nWith 30 years of experience in technological transformation, we accelerate innovation with expertise in Agentic SDLC,...",
+      "applyUrl": "https://jobs.lever.co/ciandt/5e5a57c8-133f-4c32-afa6-5ea8cbf43325",
+      "source": "Lever",
+      "sourceUrl": "https://jobs.lever.co/ciandt/5e5a57c8-133f-4c32-afa6-5ea8cbf43325",
+      "postedAt": "2026-12-29T10:15:00.802000+00:00",
+      "tags": [
+        "Claude Code",
+        "React",
+        "Next.js",
+        "TypeScript",
+        "Azure",
+        "Cursor",
+        "Copilot"
+      ],
+      "companyIcon": ""
+    },
+    {
+      "id": "gr-samsara-8261007",
+      "company": "Samsara",
+      "position": "Director, GTM AI Engineering",
+      "location": "Remote - US",
+      "locations": [
+        "Remote - US"
+      ],
+      "remote": true,
+      "salary": "",
+      "description": "Who we are Samsara (NYSE: IOT) is the pioneer of the Connected Operations™ Cloud, which is a platform that enables organizations that depend on physical operations to harness Internet of Things (IoT) data to develop actionable insights and improve their operations. At Samsara, we are helping...",
+      "applyUrl": "https://www.samsara.com/company/careers/roles/8261007?gh_jid=8261007",
+      "source": "Greenhouse",
+      "sourceUrl": "https://www.samsara.com/company/careers/roles/8261007?gh_jid=8261007",
+      "postedAt": "2026-12-29T10:01:54-05:00",
+      "tags": [
+        "Claude Code",
+        "TypeScript",
+        "Python",
+        "AWS",
+        "MCP"
+      ],
+      "companyIcon": ""
+    },
+    {
+      "id": "gr-samsara-8359994",
+      "company": "Samsara",
+      "position": "Lead Design Engineer",
+      "location": "Remote - US",
+      "locations": [
+        "Remote - US"
+      ],
+      "remote": true,
+      "salary": "",
+      "description": "Who we are Samsara (NYSE: IOT) is the pioneer of the Connected Operations™ Cloud, which is a platform that enables organizations that depend on physical operations to harness Internet of Things (IoT) data to develop actionable insights and improve their operations. At Samsara, we are helping...",
+      "applyUrl": "https://www.samsara.com/company/careers/roles/8359994?gh_jid=8359994",
+      "source": "Greenhouse",
+      "sourceUrl": "https://www.samsara.com/company/careers/roles/8359994?gh_jid=8359994",
+      "postedAt": "2026-12-29T10:01:54-05:00",
+      "tags": [
+        "Claude Code",
+        "Cursor"
+      ],
+      "companyIcon": ""
+    },
+    {
+      "id": "gr-samsara-8417647",
+      "company": "Samsara",
+      "position": "Marketing Ops Manager I",
+      "location": "Remote - Calgary · Remote - Montreal · Remote - Toronto",
+      "locations": [
+        "Remote - Calgary",
+        "Remote - Montreal",
+        "Remote - Toronto"
+      ],
+      "remote": true,
+      "salary": "",
+      "description": "Who we are Samsara (NYSE: IOT) is the pioneer of the Connected Operations™ Cloud, which is a platform that enables organizations that depend on physical operations to harness Internet of Things (IoT) data to develop actionable insights and improve their operations. At Samsara, we are helping...",
+      "applyUrl": "https://www.samsara.com/company/careers/roles/8417647?gh_jid=8417647",
+      "source": "Greenhouse",
+      "sourceUrl": "https://www.samsara.com/company/careers/roles/8417647?gh_jid=8417647",
+      "postedAt": "2026-12-29T10:01:54-05:00",
+      "tags": [
+        "Claude Code",
+        "JavaScript",
+        "Python",
+        "Cursor",
+        "MCP"
+      ],
+      "companyIcon": ""
+    },
+    {
+      "id": "gr-samsara-8052685",
+      "company": "Samsara",
+      "position": "Senior Software Engineer, Agentic Customer Platform (Poland, Remote, B2B)",
+      "location": "Remote - Poland",
+      "locations": [
+        "Remote - Poland"
+      ],
+      "remote": true,
+      "salary": "",
+      "description": "Who we are Samsara (NYSE: IOT) is the pioneer of the Connected Operations™ Cloud, which is a platform that enables organizations that depend on physical operations to harness Internet of Things (IoT) data to develop actionable insights and improve their operations. At Samsara, we are helping...",
+      "applyUrl": "https://www.samsara.com/company/careers/roles/8052685?gh_jid=8052685",
+      "source": "Greenhouse",
+      "sourceUrl": "https://www.samsara.com/company/careers/roles/8052685?gh_jid=8052685",
+      "postedAt": "2026-12-29T10:01:54-05:00",
+      "tags": [
+        "Claude Code",
+        "Cursor",
+        "GraphQL",
+        "MCP"
+      ],
+      "companyIcon": ""
+    },
+    {
+      "id": "gr-samsara-8055217",
+      "company": "Samsara",
+      "position": "Senior Software Engineer II - Platform",
+      "location": "Remote - US",
+      "locations": [
+        "Remote - US"
+      ],
+      "remote": true,
+      "salary": "",
+      "description": "Who we are Samsara (NYSE: IOT) is the pioneer of the Connected Operations™ Cloud, which is a platform that enables organizations that depend on physical operations to harness Internet of Things (IoT) data to develop actionable insights and improve their operations. At Samsara, we are helping...",
+      "applyUrl": "https://www.samsara.com/company/careers/roles/8055217?gh_jid=8055217",
+      "source": "Greenhouse",
+      "sourceUrl": "https://www.samsara.com/company/careers/roles/8055217?gh_jid=8055217",
+      "postedAt": "2026-12-29T10:01:54-05:00",
+      "tags": [
+        "Claude Code",
+        "TypeScript",
+        "Python",
+        "Go",
+        "Cursor",
+        "Copilot"
+      ],
+      "companyIcon": ""
+    },
+    {
+      "id": "gr-samsara-8411822",
+      "company": "Samsara",
+      "position": "Sr. Marketing Ops Manager I",
+      "location": "Remote - CA · Remote - Chicago · Remote - FL · Remote - Houston · Remote - PA",
+      "locations": [
+        "Remote - CA",
+        "Remote - Chicago",
+        "Remote - FL",
+        "Remote - Houston",
+        "Remote - PA"
+      ],
+      "remote": true,
+      "salary": "",
+      "description": "Who we are Samsara (NYSE: IOT) is the pioneer of the Connected Operations™ Cloud, which is a platform that enables organizations that depend on physical operations to harness Internet of Things (IoT) data to develop actionable insights and improve their operations. At Samsara, we are helping...",
+      "applyUrl": "https://www.samsara.com/company/careers/roles/8411822?gh_jid=8411822",
+      "source": "Greenhouse",
+      "sourceUrl": "https://www.samsara.com/company/careers/roles/8411822?gh_jid=8411822",
+      "postedAt": "2026-12-29T10:01:54-05:00",
+      "tags": [
+        "Claude Code",
+        "JavaScript",
+        "Python",
+        "Cursor",
+        "MCP"
+      ],
+      "companyIcon": ""
+    },
+    {
+      "id": "gr-samsara-8109358",
+      "company": "Samsara",
+      "position": "Staff Software Engineer, DevEx",
+      "location": "Remote - Canada",
+      "locations": [
+        "Remote - Canada"
+      ],
+      "remote": true,
+      "salary": "",
+      "description": "Who we are Samsara (NYSE: IOT) is the pioneer of the Connected Operations™ Cloud, which is a platform that enables organizations that depend on physical operations to harness Internet of Things (IoT) data to develop actionable insights and improve their operations. At Samsara, we are helping...",
+      "applyUrl": "https://www.samsara.com/company/careers/roles/8109358?gh_jid=8109358",
+      "source": "Greenhouse",
+      "sourceUrl": "https://www.samsara.com/company/careers/roles/8109358?gh_jid=8109358",
+      "postedAt": "2026-12-29T10:01:54-05:00",
+      "tags": [
+        "Claude Code",
+        "TypeScript",
+        "Python",
+        "Go",
+        "Cursor",
+        "Copilot"
+      ],
+      "companyIcon": ""
+    },
+    {
+      "id": "gr-nortal-5338693007",
+      "company": "Nortal",
+      "position": "(1651) Senior QA Engineer",
+      "location": "Latin America - Remote",
+      "locations": [
+        "Latin America - Remote"
+      ],
+      "remote": true,
+      "salary": "",
+      "description": "Join Nortal for your next big adventure. We are seeking Senior QA Engineer to join our team, grow with us, and teach us a few things along the way. Why join Nortal Say Goodbye to Micromanagement: We champion autonomy, open communication, and respect for diversity as our core values. Outcomes Over...",
+      "applyUrl": "https://job-boards.greenhouse.io/nortal/jobs/5338693007",
+      "source": "Greenhouse",
+      "sourceUrl": "https://job-boards.greenhouse.io/nortal/jobs/5338693007",
+      "postedAt": "2026-12-29T09:32:32-05:00",
+      "tags": [
+        "Claude Code",
+        "Python",
+        "Kubernetes"
+      ],
+      "companyIcon": ""
+    },
+    {
+      "id": "gr-kimchi-4566955009",
+      "company": "Kimchi",
+      "position": "Senior Forward Deployed Engineer | APAC | Kimchi",
+      "location": "Bengaluru, Karnataka, India · Delhi, India · Mumbai Central, Maharashtra, India · Seoul, Seoul, South Korea · Singapore",
+      "locations": [
+        "Bengaluru, Karnataka, India",
+        "Delhi, India",
+        "Mumbai Central, Maharashtra, India",
+        "Seoul, Seoul, South Korea",
+        "Singapore"
+      ],
+      "remote": false,
+      "salary": "",
+      "description": "About Kimchi.dev Kimchi.dev is the governed software factory built on CAST AI's Kubernetes and GPU heritage, with enterprise customers like Akamai, Cisco, Roku, Swisscom, and Hugging Face. It runs plan, code, review, test, deploy, and monitor in one continuous loop under customer rules, models, and...",
+      "applyUrl": "https://job-boards.greenhouse.io/kimchi/jobs/4566955009",
+      "source": "Greenhouse",
+      "sourceUrl": "https://job-boards.greenhouse.io/kimchi/jobs/4566955009",
+      "postedAt": "2026-12-29T05:37:22-05:00",
+      "tags": [
+        "Claude Code",
+        "TypeScript",
+        "Python",
+        "Go",
+        "AWS",
+        "GCP",
+        "Azure",
+        "Docker",
+        "Kubernetes",
+        "Cursor"
+      ],
+      "companyIcon": ""
+    },
+    {
+      "id": "gr-binance-5059694101",
+      "company": "Binance",
+      "position": "DevOps Engineer - Endpoint Security / Zero-Trust Platform Operations Engineer (DACS), Fully Remote",
+      "location": "Australia · Hong Kong · Malaysia · New Zealand · Singapore · Taiwan",
+      "locations": [
+        "Australia",
+        "Hong Kong",
+        "Malaysia",
+        "New Zealand",
+        "Singapore",
+        "Taiwan"
+      ],
+      "remote": false,
+      "salary": "",
+      "description": "Binance is a leading global blockchain ecosystem behind the world’s largest cryptocurrency exchange by trading volume and registered users. We are trusted by 300+ million people in 100+ countries for our industry-leading security, user fund transparency, trading engine speed, deep liquidity, and an...",
+      "applyUrl": "https://job-boards.eu.greenhouse.io/binance/jobs/5059694101",
+      "source": "Greenhouse",
+      "sourceUrl": "https://job-boards.eu.greenhouse.io/binance/jobs/5059694101",
+      "postedAt": "2026-12-29T04:28:53-05:00",
+      "tags": [
+        "Claude Code",
+        "Python",
+        "AWS",
+        "Kubernetes",
+        "Redis",
+        "MySQL",
+        "MCP"
+      ],
+      "companyIcon": ""
+    },
     {
       "id": "gr-binance-5088011101",
       "company": "Binance",
@@ -61,91 +616,6 @@
         "Python",
         "AWS",
         "GCP"
-      ],
-      "companyIcon": ""
-    },
-    {
-      "id": "gr-engine-8198911003",
-      "company": "Engine",
-      "position": "Head of Product, Travel",
-      "location": "Remote - US",
-      "locations": [
-        "Remote - US"
-      ],
-      "remote": true,
-      "salary": "",
-      "description": "About Engine Engine is the AI-native platform for intelligent travel. For a decade, Engine has built the proprietary technology and supply behind modern business travel, serving over 40,000 customers and nearly 2 million travelers, along with leading travel and AI companies that build on Engine's...",
-      "applyUrl": "https://job-boards.greenhouse.io/engine/jobs/8198911003",
-      "source": "Greenhouse",
-      "sourceUrl": "https://job-boards.greenhouse.io/engine/jobs/8198911003",
-      "postedAt": "2026-12-28T19:00:32-05:00",
-      "tags": [
-        "Claude Code",
-        "Cursor"
-      ],
-      "companyIcon": ""
-    },
-    {
-      "id": "gr-engine-8222764003",
-      "company": "Engine",
-      "position": "Sr. Product Manager, Travel Programs Data Products",
-      "location": "Remote - US",
-      "locations": [
-        "Remote - US"
-      ],
-      "remote": true,
-      "salary": "",
-      "description": "About Engine Engine is the AI-native platform for intelligent travel. For a decade, Engine has built the proprietary technology and supply behind modern business travel, serving over 40,000 customers and nearly 2 million travelers, along with leading travel and AI companies that build on Engine's...",
-      "applyUrl": "https://job-boards.greenhouse.io/engine/jobs/8222764003",
-      "source": "Greenhouse",
-      "sourceUrl": "https://job-boards.greenhouse.io/engine/jobs/8222764003",
-      "postedAt": "2026-12-28T18:53:36-05:00",
-      "tags": [
-        "Claude Code",
-        "Cursor",
-        "MCP"
-      ],
-      "companyIcon": ""
-    },
-    {
-      "id": "gr-engine-7999646003",
-      "company": "Engine",
-      "position": "Senior Product Manager, Growth",
-      "location": "Remote - US",
-      "locations": [
-        "Remote - US"
-      ],
-      "remote": true,
-      "salary": "",
-      "description": "About Engine Engine is the AI-native platform for intelligent travel. For a decade, Engine has built the proprietary technology and supply behind modern business travel, serving over 40,000 customers and nearly 2 million travelers, along with leading travel and AI companies that build on Engine's...",
-      "applyUrl": "https://job-boards.greenhouse.io/engine/jobs/7999646003",
-      "source": "Greenhouse",
-      "sourceUrl": "https://job-boards.greenhouse.io/engine/jobs/7999646003",
-      "postedAt": "2026-12-28T18:06:33-05:00",
-      "tags": [
-        "Claude Code",
-        "Cursor"
-      ],
-      "companyIcon": ""
-    },
-    {
-      "id": "gr-engine-8017121003",
-      "company": "Engine",
-      "position": "Head of Product, Growth",
-      "location": "Remote - US",
-      "locations": [
-        "Remote - US"
-      ],
-      "remote": true,
-      "salary": "",
-      "description": "About Engine Engine is the AI-native platform for intelligent travel. For a decade, Engine has built the proprietary technology and supply behind modern business travel, serving over 40,000 customers and nearly 2 million travelers, along with leading travel and AI companies that build on Engine's...",
-      "applyUrl": "https://job-boards.greenhouse.io/engine/jobs/8017121003",
-      "source": "Greenhouse",
-      "sourceUrl": "https://job-boards.greenhouse.io/engine/jobs/8017121003",
-      "postedAt": "2026-12-28T17:54:07-05:00",
-      "tags": [
-        "Claude Code",
-        "Cursor"
       ],
       "companyIcon": ""
     },
@@ -241,6 +711,34 @@
       "companyIcon": ""
     },
     {
+      "id": "rok-remote-senior-director-of-engineering-security-solutions-ai-first-pdi-technologies-1139541",
+      "company": "PDI Technologies",
+      "position": "Senior Director of Engineering, Security Solutions (AI-First)",
+      "location": "Remote (US Only)",
+      "locations": [
+        "US Only"
+      ],
+      "remote": true,
+      "salary": "",
+      "description": "At PDI Technologies, we empower some of the world's leading convenience retail and petroleum brands with cutting-edge technology solutions that drive growth and operational efficiency. By “Connecting Convenience” across the globe, we empower businesses to increase productivity, make more informed...",
+      "applyUrl": "https://remoteOK.com/remote-jobs/remote-senior-director-of-engineering-security-solutions-ai-first-pdi-technologies-1139541",
+      "source": "RemoteOK",
+      "sourceUrl": "https://remoteok.com/remote-jobs/remote-senior-director-of-engineering-security-solutions-ai-first-pdi-technologies-1139541",
+      "postedAt": "2026-12-28T12:40:21+00:00",
+      "tags": [
+        "Claude Code",
+        "React",
+        "JavaScript",
+        "Python",
+        "AWS",
+        "Docker",
+        "Cursor",
+        "Copilot",
+        "Java"
+      ],
+      "companyIcon": ""
+    },
+    {
       "id": "anth-5505956008",
       "company": "Anthropic",
       "position": "Engineering Manager, Multi-Agent Systems",
@@ -284,29 +782,6 @@
         "Claude Code",
         "Azure",
         "Copilot"
-      ],
-      "companyIcon": ""
-    },
-    {
-      "id": "gr-samsara-8052685",
-      "company": "Samsara",
-      "position": "Senior Software Engineer, Agentic Customer Platform (Poland, Remote, B2B)",
-      "location": "Remote - Poland",
-      "locations": [
-        "Remote - Poland"
-      ],
-      "remote": true,
-      "salary": "",
-      "description": "Who we are Samsara (NYSE: IOT) is the pioneer of the Connected Operations™ Cloud, which is a platform that enables organizations that depend on physical operations to harness Internet of Things (IoT) data to develop actionable insights and improve their operations. At Samsara, we are helping...",
-      "applyUrl": "https://www.samsara.com/company/careers/roles/8052685?gh_jid=8052685",
-      "source": "Greenhouse",
-      "sourceUrl": "https://www.samsara.com/company/careers/roles/8052685?gh_jid=8052685",
-      "postedAt": "2026-12-28T08:15:01-05:00",
-      "tags": [
-        "Claude Code",
-        "Cursor",
-        "GraphQL",
-        "MCP"
       ],
       "companyIcon": ""
     },
@@ -1419,39 +1894,6 @@
       "companyIcon": ""
     },
     {
-      "id": "gr-kimchi-4566955009",
-      "company": "Kimchi",
-      "position": "Senior Forward Deployed Engineer | APAC | Kimchi",
-      "location": "Bengaluru, Karnataka, India · Delhi, India · Mumbai Central, Maharashtra, India · Seoul, Seoul, South Korea · Singapore",
-      "locations": [
-        "Bengaluru, Karnataka, India",
-        "Delhi, India",
-        "Mumbai Central, Maharashtra, India",
-        "Seoul, Seoul, South Korea",
-        "Singapore"
-      ],
-      "remote": false,
-      "salary": "",
-      "description": "About Kimchi.dev Kimchi.dev is the governed software factory built on CAST AI's Kubernetes and GPU heritage, with enterprise customers like Akamai, Cisco, Roku, Swisscom, and Hugging Face. It runs plan, code, review, test, deploy, and monitor in one continuous loop under customer rules, models, and...",
-      "applyUrl": "https://job-boards.greenhouse.io/kimchi/jobs/4566955009",
-      "source": "Greenhouse",
-      "sourceUrl": "https://job-boards.greenhouse.io/kimchi/jobs/4566955009",
-      "postedAt": "2026-12-23T09:29:38-05:00",
-      "tags": [
-        "Claude Code",
-        "TypeScript",
-        "Python",
-        "Go",
-        "AWS",
-        "GCP",
-        "Azure",
-        "Docker",
-        "Kubernetes",
-        "Cursor"
-      ],
-      "companyIcon": ""
-    },
-    {
       "id": "gr-kimchi-4566873009",
       "company": "Kimchi",
       "position": "Senior Forward Deployed Engineer | Europe | Kimchi ",
@@ -1609,50 +2051,6 @@
       "companyIcon": ""
     },
     {
-      "id": "gr-andurilindustries-5030386007",
-      "company": "Anduril Industries",
-      "position": "DevOps Engineer",
-      "location": "Fort Collins, Colorado, United States",
-      "locations": [
-        "Fort Collins, Colorado, United States"
-      ],
-      "remote": false,
-      "salary": "$127,000- $170,000",
-      "description": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century’s most innovative companies to the defense industry, Anduril is changing how...",
-      "applyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5030386007?gh_jid=5030386007",
-      "source": "Greenhouse",
-      "sourceUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5030386007?gh_jid=5030386007",
-      "postedAt": "2026-12-22T19:46:20-05:00",
-      "tags": [
-        "Claude Code",
-        "Python",
-        "Docker"
-      ],
-      "companyIcon": ""
-    },
-    {
-      "id": "gr-andurilindustries-5256306007",
-      "company": "Anduril Industries",
-      "position": "DevOps Engineer, Radar",
-      "location": "Fort Collins, Colorado, United States",
-      "locations": [
-        "Fort Collins, Colorado, United States"
-      ],
-      "remote": false,
-      "salary": "$127,000- $170,000",
-      "description": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century’s most innovative companies to the defense industry, Anduril is changing how...",
-      "applyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5256306007?gh_jid=5256306007",
-      "source": "Greenhouse",
-      "sourceUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5256306007?gh_jid=5256306007",
-      "postedAt": "2026-12-22T19:46:20-05:00",
-      "tags": [
-        "Claude Code",
-        "Python",
-        "Docker"
-      ],
-      "companyIcon": ""
-    },
-    {
       "id": "gr-andurilindustries-5309459007",
       "company": "Anduril Industries",
       "position": "Forward Deployed Engineer, Production Technology",
@@ -1702,28 +2100,6 @@
         "AWS",
         "GCP",
         "Azure"
-      ],
-      "companyIcon": ""
-    },
-    {
-      "id": "gr-andurilindustries-5256305007",
-      "company": "Anduril Industries",
-      "position": "Platform Engineer, Radar",
-      "location": "Fort Collins, Colorado, United States",
-      "locations": [
-        "Fort Collins, Colorado, United States"
-      ],
-      "remote": false,
-      "salary": "$127,000- $170,000",
-      "description": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century’s most innovative companies to the defense industry, Anduril is changing how...",
-      "applyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5256305007?gh_jid=5256305007",
-      "source": "Greenhouse",
-      "sourceUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5256305007?gh_jid=5256305007",
-      "postedAt": "2026-12-22T19:46:20-05:00",
-      "tags": [
-        "Claude Code",
-        "Python",
-        "Docker"
       ],
       "companyIcon": ""
     },
@@ -2368,28 +2744,26 @@
       "companyIcon": ""
     },
     {
-      "id": "gr-mongodb-8404811",
+      "id": "gr-mongodb-8401912",
       "company": "MongoDB",
       "position": "Senior Solutions Architect - Application Modernisation",
-      "location": "Brazil · Mexico · Mexico City",
+      "location": "Cork, Ireland · Dublin · London",
       "locations": [
-        "Brazil",
-        "Mexico",
-        "Mexico City"
+        "Cork, Ireland",
+        "Dublin",
+        "London"
       ],
       "remote": false,
       "salary": "",
-      "description": "AMP Solutions Architect MongoDB’s mission is to empower innovators to create, transform, and disrupt industries by unleashing the power of software and data. We enable organizations of all sizes to easily build, scale, and run modern applications by helping them modernize legacy workloads, embrace...",
-      "applyUrl": "https://www.mongodb.com/careers/job/?gh_jid=8404811",
+      "description": "MongoDB's Application Modernization Platform (AMP) team aims to grow the adoption of MongoDB by accelerating the rate at which legacy applications built on RDBMS can be modernized to MongoDB. The AMP team uses modernization methodologies defined as agentic playbooks and skills for AI Coding...",
+      "applyUrl": "https://www.mongodb.com/careers/job/?gh_jid=8401912",
       "source": "Greenhouse",
-      "sourceUrl": "https://www.mongodb.com/careers/job/?gh_jid=8404811",
+      "sourceUrl": "https://www.mongodb.com/careers/job/?gh_jid=8401912",
       "postedAt": "2026-12-22T09:28:14-05:00",
       "tags": [
         "Claude Code",
         "Python",
         "Node.js",
-        "AWS",
-        "Azure",
         "Docker",
         "Cursor",
         "Copilot",
@@ -2639,19 +3013,19 @@
       "companyIcon": ""
     },
     {
-      "id": "gr-opswat-4751786005",
+      "id": "gr-opswat-4751785005",
       "company": "OPSWAT",
       "position": "Senior AI Engineer, Marketing",
-      "location": "EMEA",
+      "location": "AMER - Remote",
       "locations": [
-        "EMEA"
+        "AMER - Remote"
       ],
-      "remote": false,
+      "remote": true,
       "salary": "",
       "description": "OPSWAT , a global leader in IT, OT , and ICS critical infrastructure cybersecurity, delivers an end-to-end platform that gives public and private sector organizations and enterprises the critical advantage needed to protect their complex networks, secure their devices, and ensure compliance. Over...",
-      "applyUrl": "https://www.opswat.com/jobs/4751786005?gh_jid=4751786005",
+      "applyUrl": "https://www.opswat.com/jobs/4751785005?gh_jid=4751785005",
       "source": "Greenhouse",
-      "sourceUrl": "https://www.opswat.com/jobs/4751786005?gh_jid=4751786005",
+      "sourceUrl": "https://www.opswat.com/jobs/4751785005?gh_jid=4751785005",
       "postedAt": "2026-12-22T08:32:26-05:00",
       "tags": [
         "Claude Code",
@@ -5441,134 +5815,6 @@
       "companyIcon": ""
     },
     {
-      "id": "gr-samsara-8417647",
-      "company": "Samsara",
-      "position": "Marketing Ops Manager I",
-      "location": "Remote - Calgary · Remote - Montreal · Remote - Toronto",
-      "locations": [
-        "Remote - Calgary",
-        "Remote - Montreal",
-        "Remote - Toronto"
-      ],
-      "remote": true,
-      "salary": "",
-      "description": "Who we are Samsara (NYSE: IOT) is the pioneer of the Connected Operations™ Cloud, which is a platform that enables organizations that depend on physical operations to harness Internet of Things (IoT) data to develop actionable insights and improve their operations. At Samsara, we are helping...",
-      "applyUrl": "https://www.samsara.com/company/careers/roles/8417647?gh_jid=8417647",
-      "source": "Greenhouse",
-      "sourceUrl": "https://www.samsara.com/company/careers/roles/8417647?gh_jid=8417647",
-      "postedAt": "2026-12-16T12:26:36-05:00",
-      "tags": [
-        "Claude Code",
-        "JavaScript",
-        "Python",
-        "Cursor",
-        "MCP"
-      ],
-      "companyIcon": ""
-    },
-    {
-      "id": "gr-samsara-8411822",
-      "company": "Samsara",
-      "position": "Sr. Marketing Ops Manager I",
-      "location": "Remote - CA · Remote - Chicago · Remote - FL · Remote - Houston · Remote - PA",
-      "locations": [
-        "Remote - CA",
-        "Remote - Chicago",
-        "Remote - FL",
-        "Remote - Houston",
-        "Remote - PA"
-      ],
-      "remote": true,
-      "salary": "",
-      "description": "Who we are Samsara (NYSE: IOT) is the pioneer of the Connected Operations™ Cloud, which is a platform that enables organizations that depend on physical operations to harness Internet of Things (IoT) data to develop actionable insights and improve their operations. At Samsara, we are helping...",
-      "applyUrl": "https://www.samsara.com/company/careers/roles/8411822?gh_jid=8411822",
-      "source": "Greenhouse",
-      "sourceUrl": "https://www.samsara.com/company/careers/roles/8411822?gh_jid=8411822",
-      "postedAt": "2026-12-16T12:26:36-05:00",
-      "tags": [
-        "Claude Code",
-        "JavaScript",
-        "Python",
-        "Cursor",
-        "MCP"
-      ],
-      "companyIcon": ""
-    },
-    {
-      "id": "gr-samsara-8261007",
-      "company": "Samsara",
-      "position": "Director, GTM AI Engineering",
-      "location": "Remote - US",
-      "locations": [
-        "Remote - US"
-      ],
-      "remote": true,
-      "salary": "",
-      "description": "Who we are Samsara (NYSE: IOT) is the pioneer of the Connected Operations™ Cloud, which is a platform that enables organizations that depend on physical operations to harness Internet of Things (IoT) data to develop actionable insights and improve their operations. At Samsara, we are helping...",
-      "applyUrl": "https://www.samsara.com/company/careers/roles/8261007?gh_jid=8261007",
-      "source": "Greenhouse",
-      "sourceUrl": "https://www.samsara.com/company/careers/roles/8261007?gh_jid=8261007",
-      "postedAt": "2026-12-16T12:24:09-05:00",
-      "tags": [
-        "Claude Code",
-        "TypeScript",
-        "Python",
-        "AWS",
-        "MCP"
-      ],
-      "companyIcon": ""
-    },
-    {
-      "id": "gr-samsara-8055217",
-      "company": "Samsara",
-      "position": "Senior Software Engineer II - Platform",
-      "location": "Remote - US",
-      "locations": [
-        "Remote - US"
-      ],
-      "remote": true,
-      "salary": "",
-      "description": "Who we are Samsara (NYSE: IOT) is the pioneer of the Connected Operations™ Cloud, which is a platform that enables organizations that depend on physical operations to harness Internet of Things (IoT) data to develop actionable insights and improve their operations. At Samsara, we are helping...",
-      "applyUrl": "https://www.samsara.com/company/careers/roles/8055217?gh_jid=8055217",
-      "source": "Greenhouse",
-      "sourceUrl": "https://www.samsara.com/company/careers/roles/8055217?gh_jid=8055217",
-      "postedAt": "2026-12-16T12:22:48-05:00",
-      "tags": [
-        "Claude Code",
-        "TypeScript",
-        "Python",
-        "Go",
-        "Cursor",
-        "Copilot"
-      ],
-      "companyIcon": ""
-    },
-    {
-      "id": "gr-samsara-8109358",
-      "company": "Samsara",
-      "position": "Staff Software Engineer, DevEx",
-      "location": "Remote - Canada",
-      "locations": [
-        "Remote - Canada"
-      ],
-      "remote": true,
-      "salary": "",
-      "description": "Who we are Samsara (NYSE: IOT) is the pioneer of the Connected Operations™ Cloud, which is a platform that enables organizations that depend on physical operations to harness Internet of Things (IoT) data to develop actionable insights and improve their operations. At Samsara, we are helping...",
-      "applyUrl": "https://www.samsara.com/company/careers/roles/8109358?gh_jid=8109358",
-      "source": "Greenhouse",
-      "sourceUrl": "https://www.samsara.com/company/careers/roles/8109358?gh_jid=8109358",
-      "postedAt": "2026-12-16T12:21:40-05:00",
-      "tags": [
-        "Claude Code",
-        "TypeScript",
-        "Python",
-        "Go",
-        "Cursor",
-        "Copilot"
-      ],
-      "companyIcon": ""
-    },
-    {
       "id": "gr-celonis-7796205003",
       "company": "Celonis",
       "position": "Lead Deployment Architect - AI",
@@ -8245,37 +8491,6 @@
       "companyIcon": ""
     },
     {
-      "id": "gr-binance-5059694101",
-      "company": "Binance",
-      "position": "DevOps Engineer - Endpoint Security / Zero-Trust Platform Operations Engineer (DACS), Fully Remote",
-      "location": "Australia · Hong Kong · Malaysia · New Zealand · Singapore · Taiwan",
-      "locations": [
-        "Australia",
-        "Hong Kong",
-        "Malaysia",
-        "New Zealand",
-        "Singapore",
-        "Taiwan"
-      ],
-      "remote": false,
-      "salary": "",
-      "description": "Binance is a leading global blockchain ecosystem behind the world’s largest cryptocurrency exchange by trading volume and registered users. We are trusted by 300+ million people in 100+ countries for our industry-leading security, user fund transparency, trading engine speed, deep liquidity, and an...",
-      "applyUrl": "https://job-boards.eu.greenhouse.io/binance/jobs/5059694101",
-      "source": "Greenhouse",
-      "sourceUrl": "https://job-boards.eu.greenhouse.io/binance/jobs/5059694101",
-      "postedAt": "2026-12-10T22:54:02-05:00",
-      "tags": [
-        "Claude Code",
-        "Python",
-        "AWS",
-        "Kubernetes",
-        "Redis",
-        "MySQL",
-        "MCP"
-      ],
-      "companyIcon": ""
-    },
-    {
       "id": "gr-binance-5073128101",
       "company": "Binance",
       "position": "Full Stack Engineer — Recommendation Engine",
@@ -10939,28 +11154,6 @@
       "companyIcon": ""
     },
     {
-      "id": "gr-dashlane-8366806",
-      "company": "Dashlane",
-      "position": "Senior Software Engineer - Web",
-      "location": "Paris, France",
-      "locations": [
-        "Paris, France"
-      ],
-      "remote": false,
-      "salary": "",
-      "description": "About Dashlane Dashlane is transforming credential security for the modern enterprise. Built on the Dashlane Secure Cloud and powered by a proprietary AI model, the Dashlane Omnix® platform goes beyond the password vault to protect credentials where the workforce actually uses them—in the browser....",
-      "applyUrl": "https://job-boards.greenhouse.io/dashlane/jobs/8366806",
-      "source": "Greenhouse",
-      "sourceUrl": "https://job-boards.greenhouse.io/dashlane/jobs/8366806",
-      "postedAt": "2026-12-07T09:23:28-05:00",
-      "tags": [
-        "Claude Code",
-        "React",
-        "TypeScript"
-      ],
-      "companyIcon": ""
-    },
-    {
       "id": "as-statisfy-2706b69d-b145-479b-b59d-b6dae59e5ae7",
       "company": "Statisfy",
       "position": "Founding Sales Engineer",
@@ -11029,27 +11222,6 @@
         "Claude Code"
       ],
       "companyIcon": ""
-    },
-    {
-      "id": "gr-warp-6163780004",
-      "company": "Warp",
-      "position": "Software Engineer, Enterprise Security",
-      "location": "Remote within US & Canada",
-      "locations": [
-        "Remote within US & Canada"
-      ],
-      "remote": true,
-      "salary": "",
-      "description": "Warp: We're Building the Platform for Agentic Development Warp began with the vision of reimagining one of the fundamental dev tools, the terminal, to make it more usable and powerful for all developers. As AI has advanced, Warp has evolved beyond its terminal roots into a full agentic development...",
-      "applyUrl": "https://job-boards.greenhouse.io/warp/jobs/6163780004",
-      "source": "Greenhouse",
-      "sourceUrl": "https://job-boards.greenhouse.io/warp/jobs/6163780004",
-      "postedAt": "2026-12-05T00:00:15-05:00",
-      "tags": [
-        "Claude Code",
-        "Docker"
-      ],
-      "companyIcon": "https://warp.dev/favicon.ico"
     },
     {
       "id": "gr-warp-4324888004",
@@ -11942,27 +12114,6 @@
       "companyIcon": ""
     },
     {
-      "id": "gr-samsara-8359997",
-      "company": "Samsara",
-      "position": "Lead Design Engineer",
-      "location": "Remote - Canada",
-      "locations": [
-        "Remote - Canada"
-      ],
-      "remote": true,
-      "salary": "",
-      "description": "Who we are Samsara (NYSE: IOT) is the pioneer of the Connected Operations™ Cloud, which is a platform that enables organizations that depend on physical operations to harness Internet of Things (IoT) data to develop actionable insights and improve their operations. At Samsara, we are helping...",
-      "applyUrl": "https://www.samsara.com/company/careers/roles/8359997?gh_jid=8359997",
-      "source": "Greenhouse",
-      "sourceUrl": "https://www.samsara.com/company/careers/roles/8359997?gh_jid=8359997",
-      "postedAt": "2026-12-02T10:47:46-05:00",
-      "tags": [
-        "Claude Code",
-        "Cursor"
-      ],
-      "companyIcon": ""
-    },
-    {
       "id": "le-sonarsource-2144bd94-2379-44b7-8730-842014036bf0",
       "company": "Sonarsource",
       "position": "Senior Security Engineer",
@@ -12228,19 +12379,19 @@
       "companyIcon": ""
     },
     {
-      "id": "gr-affirm-8011040003",
+      "id": "gr-affirm-8011038003",
       "company": "Affirm",
       "position": "Staff Product Manager, Consumer Growth Loyalty",
-      "location": "Remote Canada",
+      "location": "Remote US",
       "locations": [
-        "Remote Canada"
+        "Remote US"
       ],
       "remote": true,
-      "salary": "$181,000 - $241,000",
+      "salary": "$230,000 - $290,000",
       "description": "At Affirm, we exist for the moments that matter—giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most. About the Product team The Product team listens to our customers’ needs and translates those insights into a clear...",
-      "applyUrl": "https://job-boards.greenhouse.io/affirm/jobs/8011040003",
+      "applyUrl": "https://job-boards.greenhouse.io/affirm/jobs/8011038003",
       "source": "Greenhouse",
-      "sourceUrl": "https://job-boards.greenhouse.io/affirm/jobs/8011040003",
+      "sourceUrl": "https://job-boards.greenhouse.io/affirm/jobs/8011038003",
       "postedAt": "2026-12-01T14:26:48-05:00",
       "tags": [
         "Claude Code",
@@ -12249,19 +12400,19 @@
       "companyIcon": ""
     },
     {
-      "id": "gr-affirm-7829429003",
+      "id": "gr-affirm-7829427003",
       "company": "Affirm",
       "position": "Staff Software Engineer, Mobile (App Infrastructure)",
-      "location": "Remote Canada",
+      "location": "Remote US",
       "locations": [
-        "Remote Canada"
+        "Remote US"
       ],
       "remote": true,
-      "salary": "$181,000 - $241,000",
+      "salary": "$230,000 - $290,000",
       "description": "At Affirm, we exist for the moments that matter—giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most. App Infrastructure is the team behind Affirm's shared mobile app infrastructure — the platform every other mobile...",
-      "applyUrl": "https://job-boards.greenhouse.io/affirm/jobs/7829429003",
+      "applyUrl": "https://job-boards.greenhouse.io/affirm/jobs/7829427003",
       "source": "Greenhouse",
-      "sourceUrl": "https://job-boards.greenhouse.io/affirm/jobs/7829429003",
+      "sourceUrl": "https://job-boards.greenhouse.io/affirm/jobs/7829427003",
       "postedAt": "2026-12-01T14:26:48-05:00",
       "tags": [
         "Claude Code",
@@ -13538,52 +13689,6 @@
       "postedAt": "2026-11-23T22:19:16.851+00:00",
       "tags": [
         "Claude Code"
-      ],
-      "companyIcon": ""
-    },
-    {
-      "id": "as-ruby-labs-7a2f44f6-9c3e-4172-90df-cf21ac7abe9f",
-      "company": "Ruby Labs",
-      "position": "Head of Product",
-      "location": "European Union · Moldova · Latvia · Albania · North Macedonia · Slovakia · Malta · Croatia · Czech Republic · Slovenia ·",
-      "locations": [
-        "European Union",
-        "Moldova",
-        "Latvia",
-        "Albania",
-        "North Macedonia",
-        "Slovakia",
-        "Malta",
-        "Croatia",
-        "Czech Republic",
-        "Slovenia",
-        "Romania",
-        "Spain",
-        "Bulgaria",
-        "Kazakhstan",
-        "Poland",
-        "Hungary",
-        "Montenegro",
-        "Estonia",
-        "Ukraine",
-        "Cyprus",
-        "Lithuania",
-        "Greece",
-        "Serbia",
-        "Bosnia",
-        "Georgia"
-      ],
-      "remote": true,
-      "salary": "",
-      "description": "ABOUT US\n\nRuby Labs is a leading tech company that creates and operates innovative consumer products. We offer a diverse range of opportunities across the health, education, and entertainment industries. Our innovative teams are driving the future of consumer-led products, and we're always looking...",
-      "applyUrl": "https://jobs.ashbyhq.com/ruby-labs/7a2f44f6-9c3e-4172-90df-cf21ac7abe9f",
-      "source": "Ashby",
-      "sourceUrl": "https://jobs.ashbyhq.com/ruby-labs/7a2f44f6-9c3e-4172-90df-cf21ac7abe9f",
-      "postedAt": "2026-11-23T21:03:31.336+00:00",
-      "tags": [
-        "Claude Code",
-        "Go",
-        "Ruby"
       ],
       "companyIcon": ""
     },
@@ -15751,7 +15856,7 @@
       ],
       "remote": false,
       "salary": "$180K – $350K • Offers Equity",
-      "description": "ABOUT US\n\nPreference Model is a superintelligence data research company. We build RL environments for training capable, better-aligned superintelligences.\n\nAlmost every aspect of how a model behaves is shaped by the reward signals it's trained on. The biggest problem with AIs today is that they...",
+      "description": "ABOUT US\n\nPreference Model is a superintelligence data research company aiming to ensure AI goes well for everyone through evals, model audits, and training environments.\n\nAlmost every aspect of how a model behaves is shaped by the reward signals it's trained on. As they get more capable, they get...",
       "applyUrl": "https://jobs.ashbyhq.com/Preference-Model/d9bd60aa-3bb4-4088-8c99-6ce677aac4bf",
       "source": "Ashby",
       "sourceUrl": "https://jobs.ashbyhq.com/Preference-Model/d9bd60aa-3bb4-4088-8c99-6ce677aac4bf",
@@ -16239,31 +16344,6 @@
         "Claude Code",
         "React",
         "Python"
-      ],
-      "companyIcon": ""
-    },
-    {
-      "id": "le-mosaictherapy-02481ab0-1db4-4781-8fa8-2b25e35fceeb",
-      "company": "Mosaictherapy",
-      "position": "Senior Software Engineer, Internal Platforms",
-      "location": "Charlotte, NC",
-      "locations": [
-        "Charlotte, NC"
-      ],
-      "remote": true,
-      "salary": "",
-      "description": " About the Role This is a senior, hands-on software engineering role. You will design, build, ship, and maintain the internal applications and services that Mosaic runs on, and set the engineering standards for how software gets built here. About 70% of the role is software development such as...",
-      "applyUrl": "https://jobs.lever.co/mosaictherapy/02481ab0-1db4-4781-8fa8-2b25e35fceeb",
-      "source": "Lever",
-      "sourceUrl": "https://jobs.lever.co/mosaictherapy/02481ab0-1db4-4781-8fa8-2b25e35fceeb",
-      "postedAt": "2026-11-06T19:38:11.058000+00:00",
-      "tags": [
-        "Claude Code",
-        "AWS",
-        "GCP",
-        "Azure",
-        "Cursor",
-        "Copilot"
       ],
       "companyIcon": ""
     },
@@ -20460,34 +20540,6 @@
       "source": "Ashby",
       "sourceUrl": "https://jobs.ashbyhq.com/neko-health/77816c3d-5bde-4289-bf6a-e647d32b0e76",
       "postedAt": "2026-10-02T09:26:56.578+00:00",
-      "tags": [
-        "Claude Code",
-        "React Native",
-        "React",
-        "Next.js",
-        "TypeScript",
-        "Azure",
-        "Swift",
-        "Kotlin"
-      ],
-      "companyIcon": ""
-    },
-    {
-      "id": "as-neko-health-bc21b16d-34d1-4b25-9ab3-7d4317d2d9db",
-      "company": "Neko Health",
-      "position": "Design Engineer, Member Experience",
-      "location": "Stockholm · London",
-      "locations": [
-        "Stockholm",
-        "London"
-      ],
-      "remote": false,
-      "salary": "",
-      "description": "MISSION\n\nNeko Health is a health technology company that opened its first clinic in Stockholm in 2018, founded by Daniel Ek and Hjalmar Nilsonne.\n\nIn one hour, our scan combines radiation-free imaging, heart and circulation measurements, and same-visit blood results with time to talk it through...",
-      "applyUrl": "https://jobs.ashbyhq.com/neko-health/bc21b16d-34d1-4b25-9ab3-7d4317d2d9db",
-      "source": "Ashby",
-      "sourceUrl": "https://jobs.ashbyhq.com/neko-health/bc21b16d-34d1-4b25-9ab3-7d4317d2d9db",
-      "postedAt": "2026-10-02T09:26:05.705+00:00",
       "tags": [
         "Claude Code",
         "React Native",
